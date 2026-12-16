@@ -1,25 +1,33 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beach Bar - SODA, QUENCHERS, CHIPS & FRUIT SHAKES</title>
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OTHERS</title>
+<style>
     body {
-        background-color: #D8C8A8;
+        background-color: #ffffff;
         margin: 20px;
         font-family: "Times New Roman", Times, serif;
     }
 
     h1 {
         text-align: center;
-        font-size: 50px;
-        font-weight: bolder;
-        color: #800000;
+        font-size: 60px;
+        color: #8DB600;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 900;
     }
+    .beach {
+    color: #000080;
+     }
 
     h2 {
+        color: #000080;
         text-align: center;
+        font-size:30px;
+        font-family: Arial, Helvetica, sans-serif;
     }
 
     table {
@@ -27,19 +35,31 @@
         border-collapse: collapse;
         width: 90%;
         max-width: 800px;
+       
     }
 
+    p { color: #000080;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 10px;
+    }
     th, td {
-        padding: 15px;
+        padding: 10px;
         text-align: left;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    
+    td {
+        color: #8DB600;
     }
 
     th {
-        text-align: center;
+        color: #000080;
+        text-align: right;
+        font-size: 18px;
     }
 
     a:link, a:visited {
-        background-color: #800000;
+        background-color: #8DB600;;
         color: white;
         padding: 14px 20px;
         text-align: center;
@@ -51,54 +71,131 @@
         background-color: #A52A2A;
     }
 
-    .navigation th {
-        padding: 8px;
+    .section-heading {
+        text-align: center;
+        font-weight: BOLD;
+        padding-top: 24px;
+        colspan: "2";
     }
 
-    .section-heading {
-        text-align: left;
-        font-weight: bold;
-        padding-top: 22px;
+    .navigation {
+        width: 90%;
+        max-width: 800px;
+        table-layout: fixed;
+        border-collapse: collapse;
+        margin: 20px auto;
     }
+
+    .navigation th {
+        width: 25%;
+        padding: 4px 2px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .navigation a:link,
+    .navigation a:visited {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 14px 0;
+        font-size: clamp(10px, 2.5vw, 16px);
+        white-space: nowrap;
+    }
+
+    @media (max-width: 380px) {
+        .navigation th {
+            padding-left: 1px;
+            padding-right: 1px;
+        }
+
+        .navigation a:link,
+        .navigation a:visited {
+            font-size: 10px;
+            padding: 12px 0;
+        }
+    }
+
+
+
+.menu-grid {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    box-sizing: border-box;
+}
+.menu-button {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    box-sizing: border-box;
+    border: 0;
+    border-bottom: 1px solid #e5e5e5;
+    background: #ffffff;
+    color: #8DB600;
+    padding: 12px 14px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    text-align: left;
+    font: 16px Arial, Helvetica, sans-serif;
+    cursor: default;
+}
+.menu-button:hover { background: #ffffff; color: #8DB600; }
+.product-name { display: block; flex: 1; min-width: 0; font-weight: 400; line-height: 1.35; }
+.product-description { display: block; margin-top: 5px; font-size: 11px; line-height: 1.35; font-weight: normal; }
+.product-prices { display: flex; flex: 0 0 90px; justify-content: flex-end; margin-top: 0; font-size: 16px; font-weight: 400; line-height: 1.35; }
+.price-label { font-size: 10px; font-weight: normal; margin-right: 3px; }
+.menu-section {
+    grid-column: 1 / -1;
+    color: #000080;
+    font: bold 20px Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 18px 0 2px;
+}
+.navigation {
+    width: 90%; max-width: 800px; table-layout: fixed;
+    border-collapse: collapse; margin: 20px auto;
+}
+.navigation th { width: 25%; padding: 4px 2px; text-align: center; }
+.navigation a:link, .navigation a:visited {
+    display: block; width: 100%; box-sizing: border-box;
+    padding: 14px 2px; font-size: clamp(9px, 2.5vw, 16px);
+    white-space: nowrap; background: #8DB600; color: #000080;
+}
+.navigation a:hover, .navigation a:active { background: #000080; color: #fff; }
+@media (max-width: 420px) {
+    body { margin: 10px; }
+    h1 { font-size: clamp(34px, 12vw, 60px); }
+    h2 { font-size: clamp(18px, 6vw, 30px); }
+    .menu-grid { width: 90%; grid-template-columns: 1fr; }
+    .navigation { width: 90%; }
+    .navigation th { padding: 3px 1px; }
+    .navigation a:link, .navigation a:visited { padding: 12px 0; font-size: clamp(9px, 2.6vw, 12px); }
+}
 </style>
 </head>
 <body>
-    <h1>BEACH BAR</h1>
-    <h2>SODA, QUENCHERS, CHIPS & FRUIT SHAKES</h2>
-    <table class="navigation">
-    <tr>
-        <th><a href="./BOTTLES.html">BOTTLES</a></th>
-        <th><a href="./COCKTAILS.html">COCKTAILS</a></th>
-        <th><a href="./OTHERS.html">OTHERS</a></th>
-    </tr>
-</table>
-    <table>
-    <tr><th colspan="2" class="section-heading">QUENCHERS</th></tr>
-    <tr><td>APPLE</td><td>80.00</td></tr>
-    <tr><td>PINEAPPLE</td><td>80.00</td></tr>
-    <tr><td>MANGO</td><td>80.00</td></tr>
-    <tr><td>CRANBERRY</td><td>150.00</td></tr>
+<h1><span class="beach">BEACH</span> BAR</h1>
+<h2>SODA, QUENCHERS, CHIPS &amp; FRUIT SHAKES</h2>
+<table class="navigation">
+<tr>
+<th><a href="./BOTTLES.html">BOTTLES</a></th>
+<th><a href="./COCKTAILS.html">COCKTAILS</a></th>
+<th><a href="./COFFEE.html">COFFEE</a></th>
+<th><a href="./OTHERS.html">OTHERS</a></th>
+</tr>
 
-    <tr><th colspan="2" class="section-heading">FRUIT SHAKES</th></tr>
-    <tr><td>MANGO</td><td>210.00</td></tr>
-    <tr><td>LYCHEE</td><td>180.00</td></tr>
-    <tr><td>BANANA</td><td>190.00</td></tr>
-    <tr><td>BANANA LYCHEE</td><td>200.00</td></tr>
 
-    <tr><th colspan="2" class="section-heading">SODA</th></tr>
-    <tr><td>COKE REGULAR (8oz)</td><td>70.00</td></tr>
-    <tr><td>ROYAL (8oz)</td><td>70.00</td></tr>
-    <tr><td>SPRITE (8oz)</td><td>70.00</td></tr>
-    <tr><td>COKE ZERO</td><td>80.00</td></tr>
-    <tr><td>SODA WATER</td><td>100.00</td></tr>
-    <tr><td>TONIC WATER</td><td>100.00</td></tr>
-    <tr><td>RED BULL</td><td>150.00</td></tr>
-    <tr><td>GINGER ALE</td><td>120.00</td></tr>
-        
-    <tr><th colspan="2" class="section-heading">CHIPS</th></tr>
-    <tr><td>LAYS</td><td>300.00</td></tr>
-    <tr><td>CHEETOS</td><td>300.00</td></tr>
-    <tr><td>DORITOS</td><td>300.00</td></tr>
-</table>
+
+
+
+
+
+</table><div class="menu-grid"><h3 class="menu-section">QUENCHERS</h3><button class="menu-button" type="button"><span class="product-name">APPLE</span><span class="product-prices"><span>80.00</span></span></button><button class="menu-button" type="button"><span class="product-name">PINEAPPLE</span><span class="product-prices"><span>80.00</span></span></button><button class="menu-button" type="button"><span class="product-name">MANGO</span><span class="product-prices"><span>80.00</span></span></button><button class="menu-button" type="button"><span class="product-name">CRANBERRY</span><span class="product-prices"><span>80.00</span></span></button><h3 class="menu-section">FRUIT SHAKES</h3><button class="menu-button" type="button"><span class="product-name">MANGO</span><span class="product-prices"><span>210.00</span></span></button><button class="menu-button" type="button"><span class="product-name">LYCHEE</span><span class="product-prices"><span>180.00</span></span></button><button class="menu-button" type="button"><span class="product-name">BANANA</span><span class="product-prices"><span>190.00</span></span></button><button class="menu-button" type="button"><span class="product-name">BANANA LYCHEE</span><span class="product-prices"><span>200.00</span></span></button><h3 class="menu-section">SODA</h3><button class="menu-button" type="button"><span class="product-name">COKE REGULAR (8oz)</span><span class="product-prices"><span>70.00</span></span></button><button class="menu-button" type="button"><span class="product-name">ROYAL (8oz)</span><span class="product-prices"><span>70.00</span></span></button><button class="menu-button" type="button"><span class="product-name">SPRITE (8oz)</span><span class="product-prices"><span>70.00</span></span></button><button class="menu-button" type="button"><span class="product-name">COKE ZERO</span><span class="product-prices"><span>80.00</span></span></button><button class="menu-button" type="button"><span class="product-name">SODA WATER</span><span class="product-prices"><span>100.00</span></span></button><button class="menu-button" type="button"><span class="product-name">TONIC WATER</span><span class="product-prices"><span>100.00</span></span></button><button class="menu-button" type="button"><span class="product-name">RED BULL</span><span class="product-prices"><span>150.00</span></span></button><button class="menu-button" type="button"><span class="product-name">GINGER ALE</span><span class="product-prices"><span>120.00</span></span></button><h3 class="menu-section">CHIPS</h3><button class="menu-button" type="button"><span class="product-name">LAYS</span><span class="product-prices"><span>300.00</span></span></button><button class="menu-button" type="button"><span class="product-name">CHEETOS</span><span class="product-prices"><span>300.00</span></span></button><button class="menu-button" type="button"><span class="product-name">DORITOS</span><span class="product-prices"><span>300.00</span></span></button></div>
 </body>
 </html>
