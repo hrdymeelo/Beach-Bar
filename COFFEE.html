@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>COFFEE</title>
+<style>
+    body {
+        background-color: #ffffff;
+        margin: 20px;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 60px;
+        color: #8DB600;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 900;
+    }
+    .beach {
+    color: #000080;
+     }
+
+    h2 {
+        color: #000080;
+        text-align: center;
+        font-size:30px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    table {
+        margin: 20px auto;
+        border-collapse: collapse;
+        width: 90%;
+        max-width: 800px;
+       
+    }
+
+    p { color: #000080;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 10px;
+    }
+    th, td {
+        padding: 10px;
+        text-align: left;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    
+    td {
+        color: #8DB600;
+    }
+
+    th {
+        color: #000080;
+        text-align: right;
+        font-size: 18px;
+    }
+
+    a:link, a:visited {
+        background-color: #8DB600;;
+        color: white;
+        padding: 14px 20px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+    }
+
+    a:hover, a:active {
+        background-color: #A52A2A;
+    }
+
+    .section-heading {
+        text-align: center;
+        font-weight: BOLD;
+        padding-top: 24px;
+        colspan: "2";
+    }
+
+    .navigation {
+        width: 90%;
+        max-width: 800px;
+        table-layout: fixed;
+        border-collapse: collapse;
+        margin: 20px auto;
+    }
+
+    .navigation th {
+        width: 25%;
+        padding: 4px 2px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .navigation a:link,
+    .navigation a:visited {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 14px 0;
+        font-size: clamp(10px, 2.5vw, 16px);
+        white-space: nowrap;
+    }
+
+    @media (max-width: 380px) {
+        .navigation th {
+            padding-left: 1px;
+            padding-right: 1px;
+        }
+
+        .navigation a:link,
+        .navigation a:visited {
+            font-size: 10px;
+            padding: 12px 0;
+        }
+    }
+
+
+
+.menu-grid {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    box-sizing: border-box;
+}
+.menu-button {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    box-sizing: border-box;
+    border: 0;
+    border-bottom: 1px solid #e5e5e5;
+    background: #ffffff;
+    color: #8DB600;
+    padding: 12px 14px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    text-align: left;
+    font: 16px Arial, Helvetica, sans-serif;
+    cursor: default;
+}
+.menu-button:hover { background: #ffffff; color: #8DB600; }
+.product-name { display: block; flex: 1; min-width: 0; font-weight: 400; line-height: 1.35; }
+.product-description { display: block; margin-top: 5px; font-size: 11px; line-height: 1.35; font-weight: normal; }
+.product-prices { display: flex; flex: 0 0 90px; justify-content: flex-end; margin-top: 0; font-size: 16px; font-weight: 400; line-height: 1.35; }
+.price-label { font-size: 10px; font-weight: normal; margin-right: 3px; }
+.menu-section {
+    grid-column: 1 / -1;
+    color: #000080;
+    font: bold 20px Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 18px 0 2px;
+}
+.navigation {
+    width: 90%; max-width: 800px; table-layout: fixed;
+    border-collapse: collapse; margin: 20px auto;
+}
+.navigation th { width: 25%; padding: 4px 2px; text-align: center; }
+.navigation a:link, .navigation a:visited {
+    display: block; width: 100%; box-sizing: border-box;
+    padding: 14px 2px; font-size: clamp(9px, 2.5vw, 16px);
+    white-space: nowrap; background: #8DB600; color: #000080;
+}
+.navigation a:hover, .navigation a:active { background: #000080; color: #fff; }
+@media (max-width: 420px) {
+    body { margin: 10px; }
+    h1 { font-size: clamp(34px, 12vw, 60px); }
+    h2 { font-size: clamp(18px, 6vw, 30px); }
+    .menu-grid { width: 90%; grid-template-columns: 1fr; }
+    .navigation { width: 90%; }
+    .navigation th { padding: 3px 1px; }
+    .navigation a:link, .navigation a:visited { padding: 12px 0; font-size: clamp(9px, 2.6vw, 12px); }
+}
+</style>
+</head>
+<body>
+    <h1><span class="beach">BEACH</span> BAR</h1>
+    <h2>COFFEE</h2>
+    <table class="navigation">
+    <tr>
+        <th><a href="./BOTTLES.html">BOTTLES</a></th>
+        <th><a href="./COCKTAILS.html">COCKTAILS</a></th>
+        <th><a href="./COFFEE.html">COFFEE</a></th>
+        <th><a href="./OTHERS.html">OTHERS</a></th>
+    </tr>
+</table>
+    <table>
+    <tr>
+        <th>COFFE BASED</th>
+        <th>HOT</th>
+        <th>COLD</th>
+    </tr>
+        
+    <tr><td>ESPRESSO</td><td>90.00</td></tr>
+    <tr><td>FLAT WHITE</td><td>120.00</td></tr>
+    <tr><td>CORADO</td><td>120.00</td></tr>
+    <tr><td>AMERICANO</td><td>110.00</td><td>120.00</td></tr>
+    <tr><td>CAPPUCCINO</td><td>120.00</td><td>130.00</td></tr>
+    <tr><td>LATTE</td><td>120.00</td><td>130.00</td></tr>
+    <tr><td>LATTE CARAMEL</td><td>150.00</td><td>160.00</td></tr>
+    <tr><td>LATTE CARAMEL MACCIATO</td><td>200.00</td><td>210.00</td></tr>
+    <tr><td>SPANISH LATTE</td><td>130.00</td><td>140.00</td></tr>
+    <tr><td>MOCHA</td><td>130.00</td><td>140.00</td></tr>
+    <tr><td>OATMILK MOCHA</td><td>180.00</td><td>190.00</td></tr>
+    <tr><td>DIRTY MATCHA</td><td>240.00</td></tr>
+
+        
+    <tr><th colspan="3" class="section-heading">NON COFFEE BASED</th></tr>
+    <tr><td>CHOCO</td><td>120.00</td><td>130.00</td></tr>
+    <tr><td>OATMILK CHOCO</td><td>170.00</td><td>180.00</td></tr>
+    <tr><td>MATCHA</td><td>140.00</td><td>150.00</td></tr>
+    <tr><td>OATMILK MATCHA</td><td>190.00</td><td>200.00</td></tr>
+</table>
+</body>
+</html>
